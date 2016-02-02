@@ -4,4 +4,4 @@ All of your questions about the contents and extreme technical nature of this re
 
 ## What is this image?
 
-![designeo.us fireball logo](../designeous_logo.png)
+![designeo.us fireball logo](designeous_logo.png)
